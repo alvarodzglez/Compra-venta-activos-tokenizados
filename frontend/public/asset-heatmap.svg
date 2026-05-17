@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 416" width="512" height="512">
+  <rect width="256" height="416" fill="#000"/>
+  <g fill="#ffffff">
+    <path d="M128 0 L128 154 L0 212 Z" opacity="0.85"/>
+    <path d="M128 0 L256 212 L128 154 Z" opacity="1"/>
+    <path d="M128 168 L0 226 L128 287 Z" opacity="0.75"/>
+    <path d="M128 168 L256 226 L128 287 Z" opacity="0.9"/>
+    <path d="M128 312 L0 240 L128 416 Z" opacity="0.95"/>
+    <path d="M128 312 L256 240 L128 416 Z" opacity="1"/>
+  </g>
+</svg>

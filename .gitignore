@@ -1,0 +1,22 @@
+# Foundry
+out/
+cache/
+broadcast/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# Env (centralizado en .env raíz; el frontend lo lee vía envDir)
+.env
+.env.local
+frontend/.env
+frontend/.env.local
+
+# Editor / IDE local
+.playwright-mcp/
+
+# Sistema
+*.stackdump
+.DS_Store
+Thumbs.db
